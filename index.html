@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Arun Lakshman - QA Automation Engineer and Python Web Scraping Specialist. Playwright automation, API testing and data extraction solutions.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Arun Lakshman | Automation & Data Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-mark">A</span><span>ARUN<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links">
+        <a href="#services">Services</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a>
+        <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR FREELANCE PROJECTS</div>
+        <p class="intro">Hi, I'm Arun Lakshman</p>
+        <h1>Test smarter.<br><span class="gradient-text">Extract better data.</span></h1>
+        <p class="hero-description">I build reliable browser automation, API test frameworks and web data extraction solutions that help teams work faster and make better decisions.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span>↘</span></a><a class="button button-ghost" href="mailto:arunlakshman3005@gmail.com">Contact me <span>↗</span></a></div>
+        <div class="hero-meta"><div><strong>6.5+</strong><span>Years in QA</span></div><i></i><div><strong>5</strong><span>Featured projects</span></div><i></i><div><strong>2</strong><span>Core service areas</span></div></div>
+      </div>
+      <div class="hero-visual" aria-label="Automation workflow illustration">
+        <div class="visual-glow"></div>
+        <div class="code-window">
+          <div class="window-top"><div class="window-dots"><b></b><b></b><b></b></div><span>automation.spec.js</span><span class="window-state">● running</span></div>
+          <div class="code-lines">
+            <p><span class="ln">01</span><span class="purple">test</span>(<span class="green">'user journey'</span>, <span class="yellow">async</span> ({ page }) =&gt; {</p>
+            <p><span class="ln">02</span>  <span class="purple">await</span> page.goto(<span class="green">'/dashboard'</span>);</p>
+            <p><span class="ln">03</span>  <span class="purple">await</span> expect(page).toHaveURL(</p>
+            <p><span class="ln">04</span>    <span class="green">/dashboard/</span></p>
+            <p><span class="ln">05</span>  );</p>
+            <p><span class="ln">06</span>});</p>
+          </div>
+          <div class="terminal"><span class="terminal-check">✓</span>  Test passed <span class="terminal-time">1.42s</span></div>
+        </div>
+        <div class="float-card float-top"><span class="float-icon">⌘</span><div><b>Playwright</b><small>Browser automation</small></div></div>
+        <div class="float-card float-bottom"><span class="float-icon purple-bg">⌁</span><div><b>Python</b><small>Data extraction</small></div></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      </div>
+    </section>
+
+    <section class="trust-strip"><div class="container trust-inner"><span>TOOLS I WORK WITH</span><div>PLAYWRIGHT</div><div>JAVASCRIPT</div><div>PYTHON</div><div>SELENIUM</div><div>REST API</div></div></section>
+
+    <section class="section container" id="services">
+      <div class="section-heading"><div><p class="eyebrow">WHAT I CAN DO</p><h2>Solutions built around<br><span class="gradient-text">your business goals.</span></h2></div><p class="section-note">From quality engineering to structured web data, I help turn repetitive work into dependable workflows.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon">◈</div><p class="card-kicker">01 / QUALITY ENGINEERING</p><h3>QA & Test Automation</h3><p>Build maintainable automation for web applications and APIs, improve regression coverage and catch issues earlier.</p><ul><li>Playwright UI automation</li><li>REST API testing</li><li>Regression & end-to-end suites</li><li>Framework setup and maintenance</li></ul><a href="#contact" class="text-link">Discuss a testing project <span>↗</span></a></article>
+        <article class="service-card service-featured"><div class="service-icon">⌁</div><p class="card-kicker">02 / DATA & AUTOMATION</p><h3>Web Scraping & Data Extraction</h3><p>Collect public web information and organise it into clean, usable datasets for research, analysis and business workflows.</p><ul><li>Python & Playwright scraping</li><li>Search results and listings extraction</li><li>Data cleaning and Excel/CSV output</li><li>Custom scraping workflows</li></ul><a href="#contact" class="text-link">Discuss a data project <span>↗</span></a></article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects"><div class="container">
+      <div class="section-heading"><div><p class="eyebrow">SELECTED WORK</p><h2>Projects that show<br><span class="gradient-text">how I solve problems.</span></h2></div><p class="section-note">A selection of hands-on QA automation and web scraping projects. Explore the source code on GitHub.</p></div>
+      <div class="filter-row" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all">All projects <span>05</span></button><button class="filter" data-filter="qa">QA automation <span>02</span></button><button class="filter" data-filter="scraping">Web scraping <span>03</span></button></div>
+      <div class="project-grid">
+        <article class="project-card" data-category="qa"><div class="project-art art-commerce"><div class="browser-bar"><i></i><i></i><i></i><span>shop.example</span></div><div class="shop-layout"><div class="shop-side"></div><div class="shop-main"><div class="shop-banner"></div><div class="shop-products"><i></i><i></i><i></i></div></div></div><span class="art-label">UI + E2E</span></div><div class="project-body"><div class="project-type">QA AUTOMATION <span>01</span></div><h3>Playwright E-commerce Automation</h3><p>Browser-based test automation project demonstrating end-to-end e-commerce testing with Playwright and JavaScript.</p><div class="tags"><span>Playwright</span><span>JavaScript</span><span>E2E</span></div><a class="project-link" href="https://github.com/arunlakshaman9797-star/playwright-ecommerce-automation" target="_blank" rel="noopener">View on GitHub <span>↗</span></a></div></article>
+        <article class="project-card" data-category="qa"><div class="project-art art-banking"><div class="bank-card"><div class="bank-chip"></div><div class="bank-lines"></div><div class="bank-number">•••• &nbsp; •••• &nbsp; 4821</div></div><div class="check-ring">✓</div><span class="art-label">UI + API</span></div><div class="project-body"><div class="project-type">QA AUTOMATION <span>02</span></div><h3>Playwright Banking Automation</h3><p>Banking demo application automation showcasing UI workflows and API testing concepts in a JavaScript framework.</p><div class="tags"><span>Playwright</span><span>API Testing</span><span>POM</span></div><a class="project-link" href="https://github.com/arunlakshaman9797-star/playwright-banking-automation" target="_blank" rel="noopener">View on GitHub <span>↗</span></a></div></article>
+        <article class="project-card" data-category="scraping"><div class="project-art art-maps"><div class="map-grid"></div><div class="map-pin">●</div><div class="map-data"><b>Places data</b><small>Extract · Clean · Export</small></div><span class="art-label">LOCAL DATA</span></div><div class="project-body"><div class="project-type">WEB SCRAPING <span>03</span></div><h3>Google Maps Scraper</h3><p>Python-based project focused on collecting and organising publicly available Google Maps listing information.</p><div class="tags"><span>Python</span><span>Playwright</span><span>Data extraction</span></div><a class="project-link" href="https://github.com/arunlakshaman9797-star/google-maps-scraper" target="_blank" rel="noopener">View on GitHub <span>↗</span></a></div></article>
+        <article class="project-card" data-category="scraping"><div class="project-art art-linkedin"><div class="profile-card"><div class="profile-avatar">in</div><div class="profile-lines"><i></i><i></i><i></i></div><div class="profile-button"></div></div><span class="art-label">PROFILE SEARCH</span></div><div class="project-body"><div class="project-type">WEB SCRAPING <span>04</span></div><h3>LinkedIn Profile Finder</h3><p>A profile discovery utility project. Use only with publicly accessible information and in line with platform terms and privacy requirements.</p><div class="tags"><span>Python</span><span>Search</span><span>Automation</span></div><a class="project-link" href="https://github.com/arunlakshaman9797-star/linkedin-profile-finder" target="_blank" rel="noopener">View on GitHub <span>↗</span></a></div></article>
+        <article class="project-card" data-category="scraping"><div class="project-art art-news"><div class="news-window"><div class="news-head"><b>NEWS</b><span>LIVE FEED</span></div><div class="news-row"><i></i><div><b></b><small></small></div></div><div class="news-row"><i></i><div><b></b><small></small></div></div><div class="news-row"><i></i><div><b></b><small></small></div></div></div><span class="art-label">NEWS DATA</span></div><div class="project-body"><div class="project-type">WEB SCRAPING <span>05</span></div><h3>Google News Scraper</h3><p>Python project for gathering Google News search results and organising extracted news information for review.</p><div class="tags"><span>Python</span><span>Playwright</span><span>Excel</span></div><a class="project-link" href="https://github.com/arunlakshaman9797-star/google-news-scraper" target="_blank" rel="noopener">View on GitHub <span>↗</span></a></div></article>
+      </div>
+    </div></section>
+
+    <section class="section container" id="skills"><div class="section-heading"><div><p class="eyebrow">MY TOOLKIT</p><h2>Technology meets<br><span class="gradient-text">practical experience.</span></h2></div><p class="section-note">A versatile toolkit across browser automation, API validation, programming and data extraction.</p></div>
+      <div class="skills-layout"><div class="skill-panel"><h3>Automation & testing</h3><div class="skill-list"><span>Playwright</span><span>Selenium</span><span>JavaScript</span><span>Java</span><span>API Testing</span><span>Postman</span><span>Page Object Model</span><span>Regression Testing</span></div></div><div class="skill-panel"><h3>Data & development</h3><div class="skill-list"><span>Python</span><span>Web Scraping</span><span>BeautifulSoup</span><span>pandas</span><span>CSV / Excel</span><span>REST APIs</span><span>Git & GitHub</span><span>GitHub Actions</span></div></div></div>
+    </section>
+
+    <section class="section about-section" id="about"><div class="container about-layout"><div><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Quality is not just<br>a checkbox. It's a<br><span class="gradient-text">way of thinking.</span></h2></div><div class="about-copy"><p>I'm a QA professional with 6.5+ years of experience in software testing, with a focus on automation and dependable product quality. I work with Playwright, Selenium, JavaScript, Java and API testing.</p><p>Alongside quality engineering, I build Python-based web data extraction projects. I enjoy solving repetitive problems with practical automation and delivering outputs that are clear, useful and maintainable.</p><div class="about-stat"><strong>6.5+</strong><span>Years of QA experience</span></div></div></div></section>
+
+    <section class="section container contact-section" id="contact"><div class="contact-card"><div class="contact-orb"></div><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's build something<br><span class="gradient-text">that works better.</span></h2><p class="contact-description">Need help with test automation, API testing or web data extraction? Tell me what you're working on.</p><div class="contact-actions"><a class="button button-primary" href="mailto:arunlakshman3005@gmail.com">Email me <span>↗</span></a><a class="button button-ghost" href="https://www.linkedin.com/in/arun-l-a39546418/" target="_blank" rel="noopener">Connect on LinkedIn <span>↗</span></a></div><div class="contact-email">arunlakshman3005@gmail.com</div></div></section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">A</span><span>ARUN<span class="brand-dot">.</span></span></a><span>© <span id="year"></span> Arun Lakshman. Built with purpose.</span><a href="#home">Back to top ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
